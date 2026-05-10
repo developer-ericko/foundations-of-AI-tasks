@@ -15,7 +15,7 @@ x_train = x_train.reshape(-1, 28*28).astype("float32") /255
 x_test = x_test.reshape(-1, 28*28).astype("float32") /255
 
 #encode labels
-y_train = to_categorical(y_train, 10)
+y_train = to_categorical(y_train, 10) //test 
 y_test = to_categorical(y_test, 10)
 
 #Building the neural network model
